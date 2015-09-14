@@ -10,7 +10,7 @@
 ![1 6](https://cloud.githubusercontent.com/assets/741594/9843085/68fe0478-5ae9-11e5-8e1a-dedf567a2a9f.png)
 7. Reminder prompt When time reach.
 ![1 7](https://cloud.githubusercontent.com/assets/741594/9843083/68fba9f8-5ae9-11e5-80dc-eaeb5baa3701.png)
-8. To exit the application, kindly right click on the tray icon as below and click 'Exit Reminder'.
+8. To exit the application, right click tray icon as below and click 'Exit Reminder'.
 ![1 8](https://cloud.githubusercontent.com/assets/741594/9843084/68fcbcb2-5ae9-11e5-89f5-bbb027a0c897.png)
 9. Enjoy !!
 

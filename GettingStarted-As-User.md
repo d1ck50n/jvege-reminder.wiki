@@ -1,4 +1,3 @@
-## Getting started as user
 1. Click [here](https://googledrive.com/host/0B7evS-BD_x5WWjl3Sy1JM2Jjcnc/jvege.jnlp) to download jvege.jnlp
 2. Execute the downloaded jnlp file from your Download directory.
 ![1 1](https://cloud.githubusercontent.com/assets/741594/9843080/68f4f89c-5ae9-11e5-91cc-ec3233302bbf.png)
